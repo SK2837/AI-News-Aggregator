@@ -1,0 +1,3 @@
+YOUTUBE_CHANNELS = [
+    "UCKelCK4ZaO6HeEI1KQjqzWA",
+]
